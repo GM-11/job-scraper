@@ -7491,6 +7491,10 @@
     "first_seen": "2026-11-12T21:42:37.948421Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
   },
+  "IBM:140453": {
+    "first_seen": "2026-11-28T17:38:48.871687Z",
+    "title": "Data Engineer-Data Platforms-SnowFlake"
+  },
   "IBM:140456": {
     "first_seen": "2026-11-12T21:42:37.948421Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
@@ -10819,6 +10823,10 @@
     "first_seen": "2026-11-28T00:22:09.357030Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
+  "IBM:146579": {
+    "first_seen": "2026-11-28T17:38:48.871687Z",
+    "title": "Application Developer-RDBMS"
+  },
   "IBM:146581": {
     "first_seen": "2026-11-28T08:59:19.740138Z",
     "title": "Application Developer-RDBMS"
@@ -10867,6 +10875,14 @@
     "first_seen": "2026-11-28T08:59:19.740138Z",
     "title": "Application Developer-Cloud FullStack"
   },
+  "IBM:146883": {
+    "first_seen": "2026-11-28T17:38:48.871687Z",
+    "title": "Application Developer-Cloud FullStack"
+  },
+  "IBM:146884": {
+    "first_seen": "2026-11-28T17:38:48.871687Z",
+    "title": "Application Developer-Cloud FullStack"
+  },
   "IBM:146885": {
     "first_seen": "2026-11-28T00:22:09.357030Z",
     "title": "Application Developer-Cloud FullStack"
@@ -10890,6 +10906,10 @@
   "IBM:147226": {
     "first_seen": "2026-11-28T00:22:09.357030Z",
     "title": "Data Engineer-Data Platforms-AWS"
+  },
+  "IBM:147249": {
+    "first_seen": "2026-11-28T17:38:48.871687Z",
+    "title": "Cloud & AI Engineer"
   },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
