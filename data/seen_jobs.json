@@ -707,6 +707,10 @@
     "first_seen": "2026-11-27T16:08:23.997636Z",
     "title": "Software Development Engineer, Finance Technology"
   },
+  "Amazon:10618395": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Software Development Engineer, FinTech General Ledger"
+  },
   "American Express:26010165": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
     "title": "Software Engineer I"
@@ -1026,6 +1030,10 @@
   "Bain & Company:112008": {
     "first_seen": "2026-11-03T10:19:42.960094Z",
     "title": "Associate Full Stack \u2013 Consumer Products AI"
+  },
+  "Bain & Company:113206": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Analyst - ENR (Full Stack Developer) CoE"
   },
   "BlackRock:102030303856": {
     "first_seen": "2026-10-16T18:12:40.681071Z",
@@ -2235,6 +2243,10 @@
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Data Scientist"
   },
+  "EXL:23228": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Full Stack Engineer"
+  },
   "EXL:23237": {
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Java Developer"
@@ -2242,6 +2254,10 @@
   "EXL:23238": {
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Google Full Stack Developer"
+  },
+  "EXL:23239": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Executive-Back-End/ Non Voice / Customer Service -Webchat"
   },
   "EXL:7078": {
     "first_seen": "2026-10-26T15:04:49.421777Z",
@@ -10595,6 +10611,22 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-Google Cloud FullStack"
   },
+  "IBM:145714": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Microsoft .NET Stack"
+  },
+  "IBM:145715": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Microsoft .NET Stack"
+  },
+  "IBM:145717": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Microsoft .NET Stack"
+  },
+  "IBM:145718": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Microsoft .NET Stack"
+  },
   "IBM:145745": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Applied AI Specialist-Cloud FullStack"
@@ -10907,6 +10939,10 @@
     "first_seen": "2026-11-28T00:22:09.357030Z",
     "title": "Software Developer (Data Ingestion) - AuthMind"
   },
+  "IBM:146503": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
   "IBM:146506": {
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Application Developer-SAP ABAP HANA"
@@ -10931,12 +10967,52 @@
     "first_seen": "2026-12-01T07:42:35.190409Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
+  "IBM:146553": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146557": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP UX"
+  },
   "IBM:146560": {
     "first_seen": "2026-12-01T07:42:35.190409Z",
     "title": "Application Developer-DevOps"
   },
+  "IBM:146562": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Microsoft Analytics"
+  },
+  "IBM:146563": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Microsoft Analytics"
+  },
+  "IBM:146565": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Microsoft Analytics"
+  },
   "IBM:146567": {
     "first_seen": "2026-11-28T00:22:09.357030Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146568": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Microsoft Analytics"
+  },
+  "IBM:146569": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146571": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146574": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146576": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
   "IBM:146579": {
@@ -10947,21 +11023,45 @@
     "first_seen": "2026-11-28T08:59:19.740138Z",
     "title": "Application Developer-RDBMS"
   },
+  "IBM:146582": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
   "IBM:146584": {
     "first_seen": "2026-11-28T00:22:09.357030Z",
     "title": "Application Developer-RDBMS"
+  },
+  "IBM:146585": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
   },
   "IBM:146587": {
     "first_seen": "2026-11-28T00:22:09.357030Z",
     "title": "Application Developer-RDBMS"
   },
+  "IBM:146588": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146590": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
   "IBM:146591": {
     "first_seen": "2026-11-28T00:22:09.357030Z",
     "title": "Application Developer-RDBMS"
   },
+  "IBM:146592": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
   "IBM:146594": {
     "first_seen": "2026-11-28T00:22:09.357030Z",
     "title": "Application Developer-RDBMS"
+  },
+  "IBM:146595": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
   },
   "IBM:146596": {
     "first_seen": "2026-11-28T08:59:19.740138Z",
@@ -10970,6 +11070,10 @@
   "IBM:146598": {
     "first_seen": "2026-11-28T00:22:09.357030Z",
     "title": "Application Developer-RDBMS"
+  },
+  "IBM:146599": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
   },
   "IBM:146600": {
     "first_seen": "2026-11-28T00:22:09.357030Z",
@@ -10981,6 +11085,30 @@
   },
   "IBM:146604": {
     "first_seen": "2026-12-01T07:42:35.190409Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146605": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146607": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146609": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146610": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146612": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146614": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
   "IBM:146615": {
@@ -11143,13 +11271,53 @@
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Application Developer-Cloud FullStack"
   },
+  "IBM:146991": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Cloud FullStack"
+  },
   "IBM:146992": {
     "first_seen": "2026-12-01T07:42:35.190409Z",
     "title": "Application Developer-Cloud FullStack"
   },
+  "IBM:147034": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Azure Cloud FullStack"
+  },
+  "IBM:147035": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Azure Cloud FullStack"
+  },
+  "IBM:147036": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Azure Cloud FullStack"
+  },
+  "IBM:147037": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Azure Cloud FullStack"
+  },
+  "IBM:147038": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Azure Cloud FullStack"
+  },
   "IBM:147055": {
     "first_seen": "2026-11-28T08:59:19.740138Z",
     "title": "Application Developer-Cloud FullStack"
+  },
+  "IBM:147076": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Azure Cloud FullStack"
+  },
+  "IBM:147085": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Azure Cloud FullStack"
+  },
+  "IBM:147086": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Azure Cloud FullStack"
+  },
+  "IBM:147088": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "Application Developer-Azure Cloud FullStack"
   },
   "IBM:147159": {
     "first_seen": "2026-11-28T00:22:09.357030Z",
@@ -13410,6 +13578,10 @@
   "Qualcomm:446722234783": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "CPU Software Engineer"
+  },
+  "Qualcomm:446722373417": {
+    "first_seen": "2026-12-02T05:25:53.370134Z",
+    "title": "CPU Firmware Developer"
   },
   "Razorpay:4699107005": {
     "first_seen": "2026-09-01T17:22:20.400601Z",
