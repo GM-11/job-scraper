@@ -1383,6 +1383,10 @@
     "first_seen": "2026-11-03T10:19:42.960094Z",
     "title": "Software Engineer"
   },
+  "DocuSign:31091": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Software Engineer"
+  },
   "DocuSign:32178": {
     "first_seen": "2026-11-25T09:32:11.411903Z",
     "title": "Product Data Scientist"
@@ -1390,6 +1394,10 @@
   "DocuSign:32179": {
     "first_seen": "2026-11-25T09:32:11.411903Z",
     "title": "Product Data Scientist"
+  },
+  "DocuSign:32987": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Software Engineer"
   },
   "EA:215928": {
     "first_seen": "2026-10-06T11:09:33.753036Z",
@@ -2487,6 +2495,10 @@
     "first_seen": "2026-10-28T13:54:41.645619Z",
     "title": "Technical Solution Engineer - RAN"
   },
+  "Ericsson:563121777512487": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Software Developer"
+  },
   "Ericsson:563121777514921": {
     "first_seen": "2026-11-06T16:40:33.766685Z",
     "title": "AI Developer"
@@ -2563,6 +2575,14 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-IT Automation"
   },
+  "HashiCorp:142109": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-IT Automation"
+  },
+  "HashiCorp:142115": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-IT Automation"
+  },
   "HashiCorp:142124": {
     "first_seen": "2026-11-12T21:42:37.948421Z",
     "title": "Application Developer-IT Automation"
@@ -2577,6 +2597,10 @@
   },
   "HashiCorp:142127": {
     "first_seen": "2026-11-12T21:42:37.948421Z",
+    "title": "Application Developer-IT Automation"
+  },
+  "HashiCorp:142871": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
     "title": "Application Developer-IT Automation"
   },
   "HashiCorp:146426": {
@@ -8139,6 +8163,10 @@
     "first_seen": "2026-11-12T21:42:37.948421Z",
     "title": "Infrastructure Specialist-DevOps"
   },
+  "IBM:141226": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Infrastructure Specialist-DevOps"
+  },
   "IBM:141229": {
     "first_seen": "2026-11-12T13:38:30.964635Z",
     "title": "Application Developer-Cloud FullStack"
@@ -8191,8 +8219,16 @@
     "first_seen": "2026-11-11T23:34:52.927864Z",
     "title": "Application Developer-Azure Cloud FullStack"
   },
+  "IBM:141277": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-Azure Cloud FullStack"
+  },
   "IBM:141280": {
     "first_seen": "2026-11-12T21:42:37.948421Z",
+    "title": "Application Developer-Azure Cloud FullStack"
+  },
+  "IBM:141344": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
     "title": "Application Developer-Azure Cloud FullStack"
   },
   "IBM:141347": {
@@ -8559,6 +8595,10 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
+  "IBM:141939": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Data Engineer-Data Platforms-Google"
+  },
   "IBM:141941": {
     "first_seen": "2026-11-11T08:30:01.187380Z",
     "title": "Data Engineer-Data Platforms-Google"
@@ -8755,6 +8795,10 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
+  "IBM:142109": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-IT Automation"
+  },
   "IBM:142110": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-SAP ABAP HANA"
@@ -8766,6 +8810,10 @@
   "IBM:142113": {
     "first_seen": "2026-11-11T23:34:52.927864Z",
     "title": "Application Developer-Asset Management"
+  },
+  "IBM:142115": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-IT Automation"
   },
   "IBM:142124": {
     "first_seen": "2026-11-12T21:42:37.948421Z",
@@ -9067,6 +9115,18 @@
     "first_seen": "2026-11-13T10:25:36.302315Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
+  "IBM:142324": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Data Engineer-Data Platforms-Databricks"
+  },
+  "IBM:142325": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Data Engineer-Data Platforms-Databricks"
+  },
+  "IBM:142326": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Data Engineer-Data Platforms-Databricks"
+  },
   "IBM:142332": {
     "first_seen": "2026-12-01T07:42:35.190409Z",
     "title": "Data Engineer-Data Platforms-Databricks"
@@ -9113,6 +9173,10 @@
   },
   "IBM:142575": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
+    "title": "Application Developer-Cloud Integration"
+  },
+  "IBM:142578": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
     "title": "Application Developer-Cloud Integration"
   },
   "IBM:142582": {
@@ -9187,9 +9251,37 @@
     "first_seen": "2026-11-13T10:25:36.302315Z",
     "title": "Application Developer-Contact Center"
   },
+  "IBM:142713": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Site Reliability Engineering Professional"
+  },
   "IBM:142714": {
     "first_seen": "2026-11-13T10:25:36.302315Z",
     "title": "Application Developer-Contact Center"
+  },
+  "IBM:142717": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Site Reliability Engineering Professional"
+  },
+  "IBM:142719": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Site Reliability Engineering Professional"
+  },
+  "IBM:142731": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-EAI"
+  },
+  "IBM:142733": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-EAI"
+  },
+  "IBM:142736": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-EAI"
+  },
+  "IBM:142738": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-EAI"
   },
   "IBM:142744": {
     "first_seen": "2026-11-13T10:25:36.302315Z",
@@ -9198,6 +9290,14 @@
   "IBM:142748": {
     "first_seen": "2026-11-13T10:25:36.302315Z",
     "title": "Application Developer-Asset Management"
+  },
+  "IBM:142759": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-EAI"
+  },
+  "IBM:142763": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-EAI"
   },
   "IBM:142772": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
@@ -9259,17 +9359,41 @@
     "first_seen": "2026-12-01T07:42:35.190409Z",
     "title": "Data Engineer-Data Platforms-Google"
   },
+  "IBM:142842": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-EAI"
+  },
+  "IBM:142844": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-EAI"
+  },
   "IBM:142849": {
     "first_seen": "2026-12-01T07:42:35.190409Z",
+    "title": "Data Engineer-Data Platforms-Google"
+  },
+  "IBM:142850": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Data Engineer-Data Platforms-Google"
+  },
+  "IBM:142856": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
     "title": "Data Engineer-Data Platforms-Google"
   },
   "IBM:142867": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-IBM Integration"
   },
+  "IBM:142869": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-Industry Packages"
+  },
   "IBM:142870": {
     "first_seen": "2026-11-23T15:43:25.267438Z",
     "title": "Application Developer-Industry Packages"
+  },
+  "IBM:142871": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-IT Automation"
   },
   "IBM:142889": {
     "first_seen": "2026-11-23T15:43:25.267438Z",
@@ -9278,6 +9402,18 @@
   "IBM:142891": {
     "first_seen": "2026-11-23T15:43:25.267438Z",
     "title": "Application Developer-Mainframe Modernization"
+  },
+  "IBM:142903": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-Open Source"
+  },
+  "IBM:142905": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-Open Source"
+  },
+  "IBM:142907": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-Open Source"
   },
   "IBM:142913": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
@@ -9338,6 +9474,14 @@
   "IBM:142931": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-Microsoft Dynamics 365 Finance & Operations"
+  },
+  "IBM:142965": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-Open Source"
+  },
+  "IBM:142967": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-Open Source"
   },
   "IBM:142970": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
@@ -9695,6 +9839,10 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-Microsoft Analytics"
   },
+  "IBM:143938": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-Cloud Integration"
+  },
   "IBM:143969": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Infrastructure Specialist-Azure DevOps"
@@ -9706,6 +9854,18 @@
   "IBM:144045": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-Microsoft Cloud"
+  },
+  "IBM:144071": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-EAI"
+  },
+  "IBM:144076": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-EAI"
+  },
+  "IBM:144080": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-EAI"
   },
   "IBM:144128": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
@@ -10943,6 +11103,10 @@
     "first_seen": "2026-11-23T15:43:25.267438Z",
     "title": "Data Scientist-Artificial Intelligence"
   },
+  "IBM:146403": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-Experience Front End"
+  },
   "IBM:146406": {
     "first_seen": "2026-11-24T14:48:40.797832Z",
     "title": "Application Developer-Experience Front End"
@@ -10962,6 +11126,14 @@
   "IBM:146441": {
     "first_seen": "2026-11-28T00:22:09.357030Z",
     "title": "Software Developer (Data Ingestion) - AuthMind"
+  },
+  "IBM:146494": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146495": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-SAP ABAP HANA"
   },
   "IBM:146496": {
     "first_seen": "2026-12-03T06:04:23.514454Z",
@@ -10989,6 +11161,10 @@
   },
   "IBM:146507": {
     "first_seen": "2026-11-28T08:59:19.740138Z",
+    "title": "Application Developer-Experience Front End"
+  },
+  "IBM:146509": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
     "title": "Application Developer-Experience Front End"
   },
   "IBM:146511": {
@@ -11021,6 +11197,10 @@
   },
   "IBM:146548": {
     "first_seen": "2026-12-01T07:42:35.190409Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:146551": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
   "IBM:146553": {
@@ -11263,6 +11443,10 @@
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
+  "IBM:146681": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-SAP UX"
+  },
   "IBM:146683": {
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Application Developer-SAP UX"
@@ -11443,6 +11627,10 @@
     "first_seen": "2026-12-03T06:04:23.514454Z",
     "title": "Application Developer-Microsoft Cloud"
   },
+  "IBM:147149": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Hardware Developer"
+  },
   "IBM:147153": {
     "first_seen": "2026-12-03T06:04:23.514454Z",
     "title": "Hardware Developer"
@@ -11473,6 +11661,10 @@
   },
   "IBM:147246": {
     "first_seen": "2026-11-30T16:44:40.045420Z",
+    "title": "Cloud & AI Engineer"
+  },
+  "IBM:147247": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
     "title": "Cloud & AI Engineer"
   },
   "IBM:147249": {
@@ -11534,6 +11726,10 @@
   "IBM:147491": {
     "first_seen": "2026-12-03T06:04:23.514454Z",
     "title": "Data Engineer-Data Integration"
+  },
+  "IBM:147827": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Data Engineer-Data Platforms-Databricks"
   },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
@@ -13555,6 +13751,10 @@
     "first_seen": "2026-12-01T07:42:35.190409Z",
     "title": "Data Engineer"
   },
+  "Oracle:352432": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Oracle Autonomous Database Site Reliability Engineer"
+  },
   "PayPal:274922421738": {
     "first_seen": "2026-09-16T06:46:55.281161Z",
     "title": "Cloud Platform Software Engineer"
@@ -13630,6 +13830,10 @@
   "PayPal:274923420765": {
     "first_seen": "2026-11-25T09:32:11.411903Z",
     "title": "Software Engineer, Web"
+  },
+  "PayPal:274923513430": {
+    "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Software Engineer"
   },
   "PayPal:274923516746": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
