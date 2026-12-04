@@ -767,6 +767,10 @@
     "first_seen": "2026-11-06T08:38:48.048328Z",
     "title": "Infrastructure Engineer I"
   },
+  "American Express:26017158": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Analyst-Control Management (Data Scientist)"
+  },
   "Apple:200628323": {
     "first_seen": "2026-08-25T09:09:56.283563Z",
     "title": "devops-engineer"
@@ -2282,6 +2286,18 @@
   "EXL:23239": {
     "first_seen": "2026-12-02T05:25:53.370134Z",
     "title": "Executive-Back-End/ Non Voice / Customer Service -Webchat"
+  },
+  "EXL:23388": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Full Stack Engineer"
+  },
+  "EXL:23393": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "AWS Data Engineer"
+  },
+  "EXL:23394": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "AWS Data Engineer"
   },
   "EXL:7078": {
     "first_seen": "2026-10-26T15:04:49.421777Z",
@@ -9711,6 +9727,10 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Data Scientist-Artificial Intelligence"
   },
+  "IBM:143364": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Data Engineer-Data Platforms-Databricks"
+  },
   "IBM:143370": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-IBM Cloud FullStack"
@@ -11515,6 +11535,18 @@
     "first_seen": "2026-12-01T07:42:35.190409Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
   },
+  "IBM:146901": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Application Developer-Azure Cloud Migration"
+  },
+  "IBM:146904": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Application Developer-Azure Cloud Migration"
+  },
+  "IBM:146909": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Application Developer-Azure Cloud Migration"
+  },
   "IBM:146921": {
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Application Developer-Cloud FullStack"
@@ -11727,9 +11759,45 @@
     "first_seen": "2026-12-03T06:04:23.514454Z",
     "title": "Data Engineer-Data Integration"
   },
+  "IBM:147657": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Data Engineer-Data Platforms-Google"
+  },
+  "IBM:147763": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Db2/SQL Developer"
+  },
   "IBM:147827": {
     "first_seen": "2026-12-04T06:51:46.075314Z",
     "title": "Data Engineer-Data Platforms-Databricks"
+  },
+  "IBM:148123": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Application Developer-Java & Web Technologies"
+  },
+  "IBM:148125": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Application Consultant-Site Reliability"
+  },
+  "IBM:148128": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Data Engineer-Business Intelligence"
+  },
+  "IBM:148155": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Software Developer - TXSeries"
+  },
+  "IBM:148156": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Compiler Developer (Frontend)"
+  },
+  "IBM:148157": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Compiler Developer (Backend)"
+  },
+  "IBM:148159": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "QA developer (Compiler/Toolchain)"
   },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
@@ -12874,6 +12942,10 @@
   "Microsoft:1970393557070761": {
     "first_seen": "2026-11-16T12:14:31.889730Z",
     "title": "Platform Engineer"
+  },
+  "Microsoft:1970393557079376": {
+    "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Software Engineer- II"
   },
   "Moody's:100062934016": {
     "first_seen": "2026-09-22T22:55:48.422309Z",
