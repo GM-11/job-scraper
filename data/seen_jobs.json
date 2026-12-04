@@ -723,6 +723,14 @@
     "first_seen": "2026-12-02T05:25:53.370134Z",
     "title": "Software Development Engineer, FinTech General Ledger"
   },
+  "Amazon:10621187": {
+    "first_seen": "2026-12-04T23:19:47.855202Z",
+    "title": "Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)"
+  },
+  "Amazon:10621367": {
+    "first_seen": "2026-12-04T23:19:47.855202Z",
+    "title": "Software Development Engineer - II, Sales Technology, Amazon Advertising"
+  },
   "American Express:26010165": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
     "title": "Software Engineer I"
@@ -2291,12 +2299,28 @@
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "Full Stack Engineer"
   },
+  "EXL:23392": {
+    "first_seen": "2026-12-04T23:19:47.855202Z",
+    "title": "AWS Data Engineer"
+  },
   "EXL:23393": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "AWS Data Engineer"
   },
   "EXL:23394": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "AWS Data Engineer"
+  },
+  "EXL:23412": {
+    "first_seen": "2026-12-04T23:19:47.855202Z",
+    "title": "AWS Data Engineer"
+  },
+  "EXL:23413": {
+    "first_seen": "2026-12-04T23:19:47.855202Z",
+    "title": "AWS Data Engineer"
+  },
+  "EXL:23416": {
+    "first_seen": "2026-12-04T23:19:47.855202Z",
     "title": "AWS Data Engineer"
   },
   "EXL:7078": {
@@ -9835,6 +9859,10 @@
     "first_seen": "2026-12-01T07:42:35.190409Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
   },
+  "IBM:143684": {
+    "first_seen": "2026-12-04T23:19:47.855202Z",
+    "title": "Data Engineer-Data Platforms-SnowFlake"
+  },
   "IBM:143725": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
@@ -9885,6 +9913,14 @@
   },
   "IBM:144080": {
     "first_seen": "2026-12-04T06:51:46.075314Z",
+    "title": "Application Developer-EAI"
+  },
+  "IBM:144117": {
+    "first_seen": "2026-12-04T23:19:47.855202Z",
+    "title": "Application Developer-EAI"
+  },
+  "IBM:144122": {
+    "first_seen": "2026-12-04T23:19:47.855202Z",
     "title": "Application Developer-EAI"
   },
   "IBM:144128": {
@@ -11625,6 +11661,10 @@
   },
   "IBM:147055": {
     "first_seen": "2026-11-28T08:59:19.740138Z",
+    "title": "Application Developer-Cloud FullStack"
+  },
+  "IBM:147063": {
+    "first_seen": "2026-12-04T23:19:47.855202Z",
     "title": "Application Developer-Cloud FullStack"
   },
   "IBM:147076": {
