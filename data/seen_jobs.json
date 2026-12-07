@@ -1779,6 +1779,10 @@
     "first_seen": "2026-09-10T19:13:45.926970Z",
     "title": "AWS Data Engineer"
   },
+  "EXL:20074": {
+    "first_seen": "2026-12-07T16:34:25.573974Z",
+    "title": "Developer (IC)"
+  },
   "EXL:20078": {
     "first_seen": "2026-09-11T15:12:38.804031Z",
     "title": "Data Scientist"
@@ -9815,6 +9819,10 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-Azure Cloud FullStack"
   },
+  "IBM:143514": {
+    "first_seen": "2026-12-07T16:34:25.573974Z",
+    "title": "Data Engineer-Data Platforms-Databricks"
+  },
   "IBM:143525": {
     "first_seen": "2026-11-21T03:30:42.832459Z",
     "title": "Application Developer-Google Cloud FullStack"
@@ -11571,6 +11579,10 @@
     "first_seen": "2026-12-01T07:42:35.190409Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
   },
+  "IBM:146900": {
+    "first_seen": "2026-12-07T16:34:25.573974Z",
+    "title": "Application Developer-Azure Cloud Migration"
+  },
   "IBM:146901": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "Application Developer-Azure Cloud Migration"
@@ -11838,6 +11850,22 @@
   "IBM:148159": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "QA developer (Compiler/Toolchain)"
+  },
+  "IBM:148337": {
+    "first_seen": "2026-12-07T16:34:25.573974Z",
+    "title": "ML Engineer-Advanced Analytics"
+  },
+  "IBM:148338": {
+    "first_seen": "2026-12-07T16:34:25.573974Z",
+    "title": "ML Engineer-Advanced Analytics"
+  },
+  "IBM:148353": {
+    "first_seen": "2026-12-07T16:34:25.573974Z",
+    "title": "Software Backend Developer"
+  },
+  "IBM:148387": {
+    "first_seen": "2026-12-07T16:34:25.573974Z",
+    "title": "Application Developer-Java & Web Technologies"
   },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
