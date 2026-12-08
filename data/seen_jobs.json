@@ -1399,6 +1399,10 @@
     "first_seen": "2026-12-04T06:51:46.075314Z",
     "title": "Software Engineer"
   },
+  "DocuSign:31587": {
+    "first_seen": "2026-12-08T06:05:57.220426Z",
+    "title": "Software Engineer"
+  },
   "DocuSign:32178": {
     "first_seen": "2026-11-25T09:32:11.411903Z",
     "title": "Product Data Scientist"
@@ -11587,6 +11591,10 @@
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "Application Developer-Azure Cloud Migration"
   },
+  "IBM:146903": {
+    "first_seen": "2026-12-08T06:05:57.220426Z",
+    "title": "Application Developer-Azure Cloud Migration"
+  },
   "IBM:146904": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "Application Developer-Azure Cloud Migration"
@@ -14510,6 +14518,10 @@
   "ServiceNow:e2ff8444a673563b": {
     "first_seen": "2026-10-27T20:06:34.856663Z",
     "title": "Software Engineer"
+  },
+  "ServiceNow:e64b11add3cd27c4": {
+    "first_seen": "2026-12-08T06:05:57.220426Z",
+    "title": "Dir, Data Engineer Mgmt"
   },
   "Standard Chartered:57382": {
     "first_seen": "2026-08-19T14:00:16.609841Z",
