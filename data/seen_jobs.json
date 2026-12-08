@@ -731,6 +731,22 @@
     "first_seen": "2026-12-04T23:19:47.855202Z",
     "title": "Software Development Engineer - II, Sales Technology, Amazon Advertising"
   },
+  "Amazon:10622890": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Software Development Engineer, Seller and AM GenAI Tools"
+  },
+  "Amazon:10622919": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Software Development Engineer, Device OS"
+  },
+  "Amazon:10622990": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Software Development Engineer, Vendor Experience"
+  },
+  "Amazon:10623362": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Software Development Engineer, Amazon"
+  },
   "American Express:26010165": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
     "title": "Software Engineer I"
@@ -2594,6 +2610,18 @@
   "Ericsson:563121777668091": {
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Data Engineer"
+  },
+  "Ericsson:563121777731518": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Agentic Backend Eng - Closed-Loop Auto"
+  },
+  "Ericsson:563121777731521": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Agentic Backend Eng -Tooling and MCP"
+  },
+  "Ericsson:563121777731523": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Agentic Backend Engineer - Orchestration"
   },
   "GlobalLogic:0061f22df64eb658": {
     "first_seen": "2026-08-18T22:47:01.768377Z",
@@ -11599,6 +11627,10 @@
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "Application Developer-Azure Cloud Migration"
   },
+  "IBM:146906": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Application Developer-Azure Cloud Migration"
+  },
   "IBM:146909": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "Application Developer-Azure Cloud Migration"
@@ -11803,6 +11835,42 @@
     "first_seen": "2026-12-03T06:04:23.514454Z",
     "title": "Application Developer-AWS Cloud FullStack"
   },
+  "IBM:147433": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:147436": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:147439": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:147441": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:147442": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:147445": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:147447": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:147448": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:147455": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
   "IBM:147485": {
     "first_seen": "2026-12-03T06:04:23.514454Z",
     "title": "Data Engineer-Data Integration"
@@ -11830,6 +11898,14 @@
   "IBM:147827": {
     "first_seen": "2026-12-04T06:51:46.075314Z",
     "title": "Data Engineer-Data Platforms-Databricks"
+  },
+  "IBM:147887": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Data Engineer-Data Platforms-SnowFlake"
+  },
+  "IBM:147890": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Data Engineer-Data Platforms-SnowFlake"
   },
   "IBM:148123": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
@@ -13159,6 +13235,10 @@
     "first_seen": "2026-11-25T20:20:13.524689Z",
     "title": "System Software Engineer"
   },
+  "NVIDIA:893399160038": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Software Test Developer - Robotics"
+  },
   "NatWest:17365916": {
     "first_seen": "2026-08-28T21:16:17.648186Z",
     "title": "WoW - Software Engineer"
@@ -13842,6 +13922,10 @@
   "Nike:R-96899": {
     "first_seen": "2026-11-05T11:53:00.800702Z",
     "title": "Information Security Platform Engineer, ITC"
+  },
+  "Nike:R-97110": {
+    "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Software Engineer I, ITC"
   },
   "Nutanix:df51dff39dcc6be7": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
