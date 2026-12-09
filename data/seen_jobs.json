@@ -747,6 +747,10 @@
     "first_seen": "2026-12-08T17:48:56.631721Z",
     "title": "Software Development Engineer, Amazon"
   },
+  "Amazon:10624127": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Software Development Engineer"
+  },
   "American Express:26010165": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
     "title": "Software Engineer I"
@@ -2599,6 +2603,10 @@
     "first_seen": "2026-11-27T16:08:23.997636Z",
     "title": "Antenna Developer - Resident Engineer"
   },
+  "Ericsson:563121777619024": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Technical Solution Engineer"
+  },
   "Ericsson:563121777640335": {
     "first_seen": "2026-11-20T13:56:25.797560Z",
     "title": "Platform & Infrastructure Engineer"
@@ -2610,6 +2618,14 @@
   "Ericsson:563121777668091": {
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Data Engineer"
+  },
+  "Ericsson:563121777681923": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Data Engineer(4)"
+  },
+  "Ericsson:563121777731513": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "DevOps - MLOps - Release Engineer"
   },
   "Ericsson:563121777731518": {
     "first_seen": "2026-12-08T17:48:56.631721Z",
@@ -9859,9 +9875,25 @@
     "first_seen": "2026-11-21T03:30:42.832459Z",
     "title": "Application Developer-Google Cloud FullStack"
   },
+  "IBM:143528": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Data Engineer-Data Platforms-Databricks"
+  },
   "IBM:143529": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-Google Cloud FullStack"
+  },
+  "IBM:143531": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Data Engineer-Data Platforms-Databricks"
+  },
+  "IBM:143537": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Data Engineer-Data Platforms-Databricks"
+  },
+  "IBM:143540": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Data Engineer-Data Platforms-Databricks"
   },
   "IBM:143555": {
     "first_seen": "2026-11-24T03:17:00.184551Z",
@@ -11599,6 +11631,18 @@
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Application Developer-Cloud FullStack"
   },
+  "IBM:146889": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Application Developer-Cloud FullStack"
+  },
+  "IBM:146891": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Application Developer-Cloud FullStack"
+  },
+  "IBM:146892": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Application Developer-Cloud FullStack"
+  },
   "IBM:146893": {
     "first_seen": "2026-11-28T08:59:19.740138Z",
     "title": "Application Developer-Cloud FullStack"
@@ -11619,6 +11663,10 @@
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "Application Developer-Azure Cloud Migration"
   },
+  "IBM:146902": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Application Developer-Azure Cloud Migration"
+  },
   "IBM:146903": {
     "first_seen": "2026-12-08T06:05:57.220426Z",
     "title": "Application Developer-Azure Cloud Migration"
@@ -11631,8 +11679,20 @@
     "first_seen": "2026-12-08T17:48:56.631721Z",
     "title": "Application Developer-Azure Cloud Migration"
   },
+  "IBM:146907": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Application Developer-Azure Cloud Migration"
+  },
   "IBM:146909": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Application Developer-Azure Cloud Migration"
+  },
+  "IBM:146910": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Application Developer-Azure Cloud Migration"
+  },
+  "IBM:146911": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
     "title": "Application Developer-Azure Cloud Migration"
   },
   "IBM:146921": {
@@ -11950,6 +12010,10 @@
   "IBM:148387": {
     "first_seen": "2026-12-07T16:34:25.573974Z",
     "title": "Application Developer-Java & Web Technologies"
+  },
+  "IBM:148625": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Application Developer-AWS Cloud FullStack"
   },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
@@ -12555,6 +12619,10 @@
     "first_seen": "2026-11-10T14:15:59.238300Z",
     "title": "SAP BTP DevOps Engineer - CI/CD"
   },
+  "Kyndryl:R-71513": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Platform Engineer \u2013 VMWARE VCF 9x with Automation"
+  },
   "Kyndryl:R-71697": {
     "first_seen": "2026-11-13T18:43:38.876838Z",
     "title": "Agentic AI Engineer \u2013 Mainframe Modernization"
@@ -12614,6 +12682,10 @@
   "Kyndryl:R-71870": {
     "first_seen": "2026-11-13T10:25:36.302315Z",
     "title": "Mainframe MQ System Programmer"
+  },
+  "Kyndryl:R-72429": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Vue Js Frontend Developer"
   },
   "Mercedes-Benz:203298": {
     "first_seen": "2026-10-10T02:27:00.831511Z",
@@ -13994,6 +14066,10 @@
   "Oracle:352828": {
     "first_seen": "2026-12-05T05:21:17.855432Z",
     "title": "Application Solution Developer 1"
+  },
+  "Oracle:353126": {
+    "first_seen": "2026-12-09T17:50:41.802346Z",
+    "title": "Java Full Stack developer-NetSuite"
   },
   "PayPal:274922421738": {
     "first_seen": "2026-09-16T06:46:55.281161Z",
