@@ -751,6 +751,10 @@
     "first_seen": "2026-12-09T17:50:41.802346Z",
     "title": "Software Development Engineer"
   },
+  "Amazon:10625261": {
+    "first_seen": "2026-12-10T07:41:39.285427Z",
+    "title": "Data Engineer I, Data Engineer I"
+  },
   "American Express:26010165": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
     "title": "Software Engineer I"
@@ -2350,6 +2354,10 @@
   "EXL:23416": {
     "first_seen": "2026-12-04T23:19:47.855202Z",
     "title": "AWS Data Engineer"
+  },
+  "EXL:23542": {
+    "first_seen": "2026-12-10T07:41:39.285427Z",
+    "title": "Associate - Application Engineer"
   },
   "EXL:7078": {
     "first_seen": "2026-10-26T15:04:49.421777Z",
@@ -9891,6 +9899,10 @@
     "first_seen": "2026-12-09T17:50:41.802346Z",
     "title": "Data Engineer-Data Platforms-Databricks"
   },
+  "IBM:143538": {
+    "first_seen": "2026-12-10T07:41:39.285427Z",
+    "title": "Data Engineer-Data Platforms-Databricks"
+  },
   "IBM:143540": {
     "first_seen": "2026-12-09T17:50:41.802346Z",
     "title": "Data Engineer-Data Platforms-Databricks"
@@ -12014,6 +12026,10 @@
   "IBM:148625": {
     "first_seen": "2026-12-09T17:50:41.802346Z",
     "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:148671": {
+    "first_seen": "2026-12-10T07:41:39.285427Z",
+    "title": "Application Developer-Cloud FullStack"
   },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
@@ -14638,6 +14654,10 @@
   "Schneider Electric:130965": {
     "first_seen": "2026-08-18T22:47:01.768377Z",
     "title": "Product Application Engineer"
+  },
+  "ServiceNow:0a82df5684bb645e": {
+    "first_seen": "2026-12-10T07:41:39.285427Z",
+    "title": "DevOps Engineer"
   },
   "ServiceNow:10cb97d93600781e": {
     "first_seen": "2026-11-05T19:33:39.183924Z",
