@@ -579,6 +579,10 @@
     "first_seen": "2026-10-28T06:33:50.474059Z",
     "title": "Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)"
   },
+  "Amazon:10590906": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Software Development Engineer, RBS Tech"
+  },
   "Amazon:10590907": {
     "first_seen": "2026-11-03T10:19:42.960094Z",
     "title": "Software Development Engineer, RBS Tech"
@@ -751,9 +755,17 @@
     "first_seen": "2026-12-09T17:50:41.802346Z",
     "title": "Software Development Engineer"
   },
+  "Amazon:10624515": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Software Development Engineer, Amazon Time & Pay Innovation"
+  },
   "Amazon:10625261": {
     "first_seen": "2026-12-10T07:41:39.285427Z",
     "title": "Data Engineer I, Data Engineer I"
+  },
+  "Amazon:10626644": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Software Development Engineer in Test II, Amazon Prime Core Services"
   },
   "American Express:26010165": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
@@ -1238,6 +1250,14 @@
   "Dell:299942": {
     "first_seen": "2026-10-22T14:30:07.107634Z",
     "title": ".NET Software Engineer (SRE / DevOps)"
+  },
+  "Dell:303533": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Advisor, Machine Learning Engineer"
+  },
+  "Dell:303539": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Advisor, Machine Learning Engineer"
   },
   "DocuSign:27897": {
     "first_seen": "2026-08-18T22:47:01.768377Z",
@@ -2366,6 +2386,10 @@
   "EXL:23542": {
     "first_seen": "2026-12-10T07:41:39.285427Z",
     "title": "Associate - Application Engineer"
+  },
+  "EXL:23590": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Engineer"
   },
   "EXL:7078": {
     "first_seen": "2026-10-26T15:04:49.421777Z",
@@ -8991,8 +9015,16 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
+  "IBM:142149": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
   "IBM:142150": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:142152": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
   "IBM:142154": {
@@ -9023,6 +9055,10 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-SAP Enterprise Integration"
   },
+  "IBM:142162": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
   "IBM:142163": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-SAP Enterprise Integration"
@@ -9031,13 +9067,29 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-SAP Enterprise Integration"
   },
+  "IBM:142165": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
   "IBM:142166": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-SAP Enterprise Integration"
   },
+  "IBM:142167": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:142170": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
   "IBM:142172": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-SAP Enterprise Integration"
+  },
+  "IBM:142173": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-SAP ABAP HANA"
   },
   "IBM:142182": {
     "first_seen": "2026-11-12T13:38:30.964635Z",
@@ -9047,6 +9099,10 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-AWS Cloud Migration"
   },
+  "IBM:142186": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
   "IBM:142187": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-AWS Cloud Migration"
@@ -9054,6 +9110,10 @@
   "IBM:142188": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-AWS Cloud Migration"
+  },
+  "IBM:142189": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-SAP ABAP HANA"
   },
   "IBM:142190": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
@@ -9109,6 +9169,26 @@
   },
   "IBM:142209": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:142210": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:142212": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:142213": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:142214": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:142216": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
   "IBM:142217": {
@@ -9207,6 +9287,10 @@
     "first_seen": "2026-11-13T10:25:36.302315Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
+  "IBM:142261": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
   "IBM:142262": {
     "first_seen": "2026-11-13T10:25:36.302315Z",
     "title": "Application Developer-SAP ABAP HANA"
@@ -9261,6 +9345,10 @@
   },
   "IBM:142340": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
+    "title": "Data Engineer-Data Platforms-SnowFlake"
+  },
+  "IBM:142348": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
   },
   "IBM:142357": {
@@ -9833,6 +9921,10 @@
   },
   "IBM:143364": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
+    "title": "Data Engineer-Data Platforms-Databricks"
+  },
+  "IBM:143366": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
     "title": "Data Engineer-Data Platforms-Databricks"
   },
   "IBM:143370": {
@@ -10587,6 +10679,18 @@
     "first_seen": "2026-11-24T14:48:40.797832Z",
     "title": "Application Developer-Cloud FullStack"
   },
+  "IBM:144726": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Data Engineer-Data Integration"
+  },
+  "IBM:144727": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Data Engineer-Data Integration"
+  },
+  "IBM:144728": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Data Engineer-Data Integration"
+  },
   "IBM:144729": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Data Engineer-Data Integration"
@@ -10605,6 +10709,10 @@
   },
   "IBM:144736": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
+    "title": "Data Engineer-Data Integration"
+  },
+  "IBM:144737": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
     "title": "Data Engineer-Data Integration"
   },
   "IBM:144738": {
@@ -12003,6 +12111,10 @@
     "first_seen": "2026-12-11T01:15:43.864299Z",
     "title": "Application Developer-System i"
   },
+  "IBM:147470": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
   "IBM:147485": {
     "first_seen": "2026-12-03T06:04:23.514454Z",
     "title": "Data Engineer-Data Integration"
@@ -12095,8 +12207,20 @@
     "first_seen": "2026-12-11T01:15:43.864299Z",
     "title": "Application Developer-AWS Cloud FullStack"
   },
+  "IBM:148897": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Test Automation Developer"
+  },
+  "IBM:148918": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Data Engineer-Data Platforms-Google"
+  },
   "IBM:148919": {
     "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Data Engineer-Data Platforms-Google"
+  },
+  "IBM:148920": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
     "title": "Data Engineer-Data Platforms-Google"
   },
   "IBM:79363": {
@@ -14131,6 +14255,10 @@
     "first_seen": "2026-10-24T07:56:06.893989Z",
     "title": "Data Engineer"
   },
+  "Oracle:346271": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Platform Software Engineer (Java & Cloud/DevOps)"
+  },
   "Oracle:346331": {
     "first_seen": "2026-10-27T14:05:11.017514Z",
     "title": "UiPath Developer"
@@ -14158,6 +14286,10 @@
   "Oracle:352828": {
     "first_seen": "2026-12-05T05:21:17.855432Z",
     "title": "Application Solution Developer 1"
+  },
+  "Oracle:352964": {
+    "first_seen": "2026-12-11T17:24:16.951728Z",
+    "title": "Software Engineer, Platform"
   },
   "Oracle:353126": {
     "first_seen": "2026-12-09T17:50:41.802346Z",
