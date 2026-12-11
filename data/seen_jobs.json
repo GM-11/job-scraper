@@ -2327,6 +2327,10 @@
     "first_seen": "2026-12-02T05:25:53.370134Z",
     "title": "Executive-Back-End/ Non Voice / Customer Service -Webchat"
   },
+  "EXL:23349": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Application Engineer"
+  },
   "EXL:23388": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "Full Stack Engineer"
@@ -2354,6 +2358,10 @@
   "EXL:23416": {
     "first_seen": "2026-12-04T23:19:47.855202Z",
     "title": "AWS Data Engineer"
+  },
+  "EXL:23432": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "DevOps - Specialist"
   },
   "EXL:23542": {
     "first_seen": "2026-12-10T07:41:39.285427Z",
@@ -2646,6 +2654,14 @@
   "Ericsson:563121777731523": {
     "first_seen": "2026-12-08T17:48:56.631721Z",
     "title": "Agentic Backend Engineer - Orchestration"
+  },
+  "Ericsson:563121777768253": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Software Engineer"
+  },
+  "Ericsson:563121777776014": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Telecom Solution Tool Developer"
   },
   "GlobalLogic:0061f22df64eb658": {
     "first_seen": "2026-08-18T22:47:01.768377Z",
@@ -8879,6 +8895,10 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
+  "IBM:142076": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
   "IBM:142101": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Application Developer-SAP ABAP HANA"
@@ -10279,6 +10299,10 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Data Engineer-Data Integration"
   },
+  "IBM:144545": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Data Scientist-Artificial Intelligence"
+  },
   "IBM:144547": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Data Scientist-Artificial Intelligence"
@@ -10479,6 +10503,10 @@
     "first_seen": "2026-11-23T15:43:25.267438Z",
     "title": "Data Scientist-Artificial Intelligence"
   },
+  "IBM:144704": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Data Scientist-Artificial Intelligence"
+  },
   "IBM:144706": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Data Scientist-Artificial Intelligence"
@@ -10489,6 +10517,14 @@
   },
   "IBM:144708": {
     "first_seen": "2026-11-23T15:43:25.267438Z",
+    "title": "Data Scientist-Artificial Intelligence"
+  },
+  "IBM:144709": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Data Scientist-Artificial Intelligence"
+  },
+  "IBM:144710": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
     "title": "Data Scientist-Artificial Intelligence"
   },
   "IBM:144711": {
@@ -11943,6 +11979,30 @@
     "first_seen": "2026-12-08T17:48:56.631721Z",
     "title": "Application Developer-AWS Cloud FullStack"
   },
+  "IBM:147456": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Application Developer-System i"
+  },
+  "IBM:147459": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Application Developer-System i"
+  },
+  "IBM:147461": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Application Developer-System i"
+  },
+  "IBM:147464": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Application Developer-System i"
+  },
+  "IBM:147468": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Application Developer-System i"
+  },
+  "IBM:147469": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Application Developer-System i"
+  },
   "IBM:147485": {
     "first_seen": "2026-12-03T06:04:23.514454Z",
     "title": "Data Engineer-Data Integration"
@@ -12031,9 +12091,21 @@
     "first_seen": "2026-12-10T07:41:39.285427Z",
     "title": "Application Developer-Cloud FullStack"
   },
+  "IBM:148722": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:148919": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Data Engineer-Data Platforms-Google"
+  },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
     "title": "Application Developer-Cloud FullStack"
+  },
+  "IBM:85399": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Data Scientist-Artificial Intelligence"
   },
   "IBM:86123": {
     "first_seen": "2026-09-01T12:29:01.053869Z",
@@ -13263,6 +13335,10 @@
     "first_seen": "2026-09-04T06:41:48.682470Z",
     "title": "Software Solutions Engineer"
   },
+  "NVIDIA:893396122534": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "System Software Engineer - GPU Profiling"
+  },
   "NVIDIA:893397023931": {
     "first_seen": "2026-08-18T23:31:21.778757Z",
     "title": "Systems Software Engineer, CPU Manageability Stack"
@@ -14170,6 +14246,10 @@
   "PayPal:274923516746": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Machine Learning Engineer, Fraud (Crypto & Debit Card)"
+  },
+  "PayPal:274923892411": {
+    "first_seen": "2026-12-11T01:15:43.864299Z",
+    "title": "Software Engineer, Android"
   },
   "Paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
     "first_seen": "2026-11-19T14:16:18.358448Z",
