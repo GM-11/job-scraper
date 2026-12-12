@@ -12135,6 +12135,10 @@
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "Data Engineer-Data Platforms-Google"
   },
+  "IBM:147666": {
+    "first_seen": "2026-12-12T09:31:36.455125Z",
+    "title": "Data Engineer-Data Platforms-SnowFlake"
+  },
   "IBM:147763": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "Db2/SQL Developer"
@@ -12178,6 +12182,10 @@
   "IBM:148159": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "QA developer (Compiler/Toolchain)"
+  },
+  "IBM:148229": {
+    "first_seen": "2026-12-12T09:31:36.455125Z",
+    "title": "Back-End Developer"
   },
   "IBM:148337": {
     "first_seen": "2026-12-07T16:34:25.573974Z",
