@@ -775,6 +775,10 @@
     "first_seen": "2026-12-13T15:31:40.499047Z",
     "title": "Software Development Engineer, Time & Pay Innovation"
   },
+  "Amazon:10627794": {
+    "first_seen": "2026-12-15T03:05:25.211689Z",
+    "title": "SDE I Intern, Amazon University Talent Acquisition"
+  },
   "American Express:26010165": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
     "title": "Software Engineer I"
@@ -9359,6 +9363,10 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
   },
+  "IBM:142345": {
+    "first_seen": "2026-12-15T03:05:25.211689Z",
+    "title": "Data Engineer-Data Platforms-SnowFlake"
+  },
   "IBM:142348": {
     "first_seen": "2026-12-11T17:24:16.951728Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
@@ -11475,6 +11483,10 @@
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Application Developer-SAP Enterprise Integration"
   },
+  "IBM:146530": {
+    "first_seen": "2026-12-15T03:05:25.211689Z",
+    "title": "Application Developer-SAP UX"
+  },
   "IBM:146543": {
     "first_seen": "2026-12-03T06:04:23.514454Z",
     "title": "Application Developer-SAP ABAP HANA"
@@ -12242,6 +12254,14 @@
   "IBM:148920": {
     "first_seen": "2026-12-11T17:24:16.951728Z",
     "title": "Data Engineer-Data Platforms-Google"
+  },
+  "IBM:149106": {
+    "first_seen": "2026-12-15T03:05:25.211689Z",
+    "title": "Software Developer"
+  },
+  "IBM:149274": {
+    "first_seen": "2026-12-15T03:05:25.211689Z",
+    "title": "Application Developer-EAI"
   },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
@@ -14399,6 +14419,18 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Machine Learning Engineer, Fraud (Crypto & Debit Card)"
   },
+  "PayPal:274923870546": {
+    "first_seen": "2026-12-15T03:05:25.211689Z",
+    "title": "Software Engineer, iOS"
+  },
+  "PayPal:274923892377": {
+    "first_seen": "2026-12-15T03:05:25.211689Z",
+    "title": "Software Engineer - Backend"
+  },
+  "PayPal:274923892379": {
+    "first_seen": "2026-12-15T03:05:25.211689Z",
+    "title": "Software Engineer - Back End"
+  },
   "PayPal:274923892411": {
     "first_seen": "2026-12-11T01:15:43.864299Z",
     "title": "Software Engineer, Android"
@@ -14658,6 +14690,10 @@
   "S&P Global:332989": {
     "first_seen": "2026-11-25T20:20:13.524689Z",
     "title": "AI Engineer - Tax"
+  },
+  "S&P Global:333072": {
+    "first_seen": "2026-12-15T03:05:25.211689Z",
+    "title": "Infrastructure Automation Developer"
   },
   "Salesforce:JR281671": {
     "first_seen": "2026-08-19T05:42:38.600022Z",
