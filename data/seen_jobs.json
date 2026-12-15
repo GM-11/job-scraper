@@ -727,6 +727,10 @@
     "first_seen": "2026-12-02T05:25:53.370134Z",
     "title": "Software Development Engineer, FinTech General Ledger"
   },
+  "Amazon:10618709": {
+    "first_seen": "2026-12-15T22:23:10.800726Z",
+    "title": "Software Development Engineer, Prime Video - Linear Experience"
+  },
   "Amazon:10621187": {
     "first_seen": "2026-12-04T23:19:47.855202Z",
     "title": "Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)"
@@ -823,6 +827,10 @@
     "first_seen": "2026-11-06T08:38:48.048328Z",
     "title": "Infrastructure Engineer I"
   },
+  "American Express:26016777": {
+    "first_seen": "2026-12-15T22:23:10.800726Z",
+    "title": "Data Engineer I"
+  },
   "American Express:26017158": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "Analyst-Control Management (Data Scientist)"
@@ -890,6 +898,10 @@
   "Apple:200694893": {
     "first_seen": "2026-11-17T05:14:35.504754Z",
     "title": "fullstack-engineer-ets"
+  },
+  "Apple:200698980": {
+    "first_seen": "2026-12-15T22:23:10.800726Z",
+    "title": "java-full-stack-developer-aidp"
   },
   "Arcesium:5207754007": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
@@ -1239,6 +1251,10 @@
     "first_seen": "2026-10-29T10:49:45.030847Z",
     "title": "Software Engineer- C Netconf/Yang"
   },
+  "Ciena:R032234": {
+    "first_seen": "2026-12-15T22:23:10.800726Z",
+    "title": "Software Developer | Python | Go"
+  },
   "Coinbase:7558051": {
     "first_seen": "2026-09-14T23:51:28.729789Z",
     "title": "Software Engineer, EAA Integrations"
@@ -1470,6 +1486,10 @@
   "DocuSign:32987": {
     "first_seen": "2026-12-04T06:51:46.075314Z",
     "title": "Software Engineer"
+  },
+  "DocuSign:33333": {
+    "first_seen": "2026-12-15T22:23:10.800726Z",
+    "title": "GenAI Developer"
   },
   "EA:215928": {
     "first_seen": "2026-10-06T11:09:33.753036Z",
@@ -12075,6 +12095,14 @@
     "first_seen": "2026-12-03T06:04:23.514454Z",
     "title": "Application Developer-AWS Cloud FullStack"
   },
+  "IBM:147430": {
+    "first_seen": "2026-12-15T22:23:10.800726Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:147432": {
+    "first_seen": "2026-12-15T22:23:10.800726Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
   "IBM:147433": {
     "first_seen": "2026-12-08T17:48:56.631721Z",
     "title": "Application Developer-AWS Cloud FullStack"
@@ -12105,6 +12133,14 @@
   },
   "IBM:147448": {
     "first_seen": "2026-12-08T17:48:56.631721Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:147451": {
+    "first_seen": "2026-12-15T22:23:10.800726Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:147454": {
+    "first_seen": "2026-12-15T22:23:10.800726Z",
     "title": "Application Developer-AWS Cloud FullStack"
   },
   "IBM:147455": {
@@ -12238,6 +12274,10 @@
   "IBM:148722": {
     "first_seen": "2026-12-11T01:15:43.864299Z",
     "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:148893": {
+    "first_seen": "2026-12-15T22:23:10.800726Z",
+    "title": "Full Stack Developer"
   },
   "IBM:148897": {
     "first_seen": "2026-12-11T17:24:16.951728Z",
@@ -14547,6 +14587,10 @@
     "first_seen": "2026-11-06T08:38:48.048328Z",
     "title": "Voice AI Systems  Engineer"
   },
+  "Qualcomm:446722086417": {
+    "first_seen": "2026-12-15T22:23:10.800726Z",
+    "title": "Engineer - SSG TME developer"
+  },
   "Qualcomm:446722206529": {
     "first_seen": "2026-11-26T13:37:42.858111Z",
     "title": "DSP Systems Engineer"
@@ -15118,6 +15162,10 @@
   "Texas Instruments:25020450": {
     "first_seen": "2026-12-03T06:04:23.514454Z",
     "title": "AI/ML Engineer"
+  },
+  "Texas Instruments:25020869": {
+    "first_seen": "2026-12-15T22:23:10.800726Z",
+    "title": "Software Engineer"
   },
   "Thomson Reuters:JREQ199695": {
     "first_seen": "2026-11-06T16:40:33.766685Z",
