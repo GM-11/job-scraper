@@ -2411,6 +2411,10 @@
     "first_seen": "2026-12-04T23:19:47.855202Z",
     "title": "AWS Data Engineer"
   },
+  "EXL:23421": {
+    "first_seen": "2026-12-16T10:34:01.527998Z",
+    "title": "Data Engineer"
+  },
   "EXL:23432": {
     "first_seen": "2026-12-11T01:15:43.864299Z",
     "title": "DevOps - Specialist"
@@ -13607,6 +13611,10 @@
     "first_seen": "2026-12-08T17:48:56.631721Z",
     "title": "Software Test Developer - Robotics"
   },
+  "NVIDIA:893399328913": {
+    "first_seen": "2026-12-16T10:34:01.527998Z",
+    "title": "System Software Engineer - GPU Profiling Engineer"
+  },
   "NatWest:17365916": {
     "first_seen": "2026-08-28T21:16:17.648186Z",
     "title": "WoW - Software Engineer"
@@ -14994,6 +15002,10 @@
   "ServiceNow:afe48d4e147ad3c5": {
     "first_seen": "2026-11-05T19:33:39.183924Z",
     "title": "Software Engineer - Backend"
+  },
+  "ServiceNow:b6e7fd427983d944": {
+    "first_seen": "2026-12-16T10:34:01.527998Z",
+    "title": "Software Engineer - Full Stack"
   },
   "ServiceNow:c5495162266fb669": {
     "first_seen": "2026-11-05T19:33:39.183924Z",
