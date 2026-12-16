@@ -783,6 +783,10 @@
     "first_seen": "2026-12-15T03:05:25.211689Z",
     "title": "SDE I Intern, Amazon University Talent Acquisition"
   },
+  "Amazon:10631343": {
+    "first_seen": "2026-12-16T20:42:37.587729Z",
+    "title": "Software Development Engineer, Advertising Trust, Advertising Trust Tech"
+  },
   "American Express:26010165": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
     "title": "Software Engineer I"
@@ -902,6 +906,10 @@
   "Apple:200698980": {
     "first_seen": "2026-12-15T22:23:10.800726Z",
     "title": "java-full-stack-developer-aidp"
+  },
+  "Apple:200699506": {
+    "first_seen": "2026-12-16T20:42:37.587729Z",
+    "title": "frontend-engineer-bpr"
   },
   "Arcesium:5207754007": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
@@ -2553,7 +2561,7 @@
   },
   "Ericsson:563121777104683": {
     "first_seen": "2026-10-06T11:09:33.753036Z",
-    "title": "Network Engineer-Data Center & WAN"
+    "title": "Network Engineer-Data Center & LAN"
   },
   "Ericsson:563121777109090": {
     "first_seen": "2026-10-13T10:09:15.397424Z",
@@ -9791,6 +9799,10 @@
     "first_seen": "2026-11-24T14:48:40.797832Z",
     "title": "Data Scientist-Artificial Intelligence"
   },
+  "IBM:143034": {
+    "first_seen": "2026-12-16T20:42:37.587729Z",
+    "title": "Data Scientist-Artificial Intelligence"
+  },
   "IBM:143035": {
     "first_seen": "2026-11-24T03:17:00.184551Z",
     "title": "Data Scientist-Artificial Intelligence"
@@ -10063,6 +10075,10 @@
     "first_seen": "2026-12-09T17:50:41.802346Z",
     "title": "Data Engineer-Data Platforms-Databricks"
   },
+  "IBM:143550": {
+    "first_seen": "2026-12-16T20:42:37.587729Z",
+    "title": "Data Engineer-Data Platforms-Databricks"
+  },
   "IBM:143555": {
     "first_seen": "2026-11-24T03:17:00.184551Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
@@ -10189,6 +10205,10 @@
   },
   "IBM:144187": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
+    "title": "Applied AI Specialist-Cloud FullStack"
+  },
+  "IBM:144194": {
+    "first_seen": "2026-12-16T20:42:37.587729Z",
     "title": "Applied AI Specialist-Cloud FullStack"
   },
   "IBM:144207": {
@@ -10445,6 +10465,10 @@
   },
   "IBM:144548": {
     "first_seen": "2026-11-24T14:48:40.797832Z",
+    "title": "Data Scientist-Artificial Intelligence"
+  },
+  "IBM:144550": {
+    "first_seen": "2026-12-16T20:42:37.587729Z",
     "title": "Data Scientist-Artificial Intelligence"
   },
   "IBM:144554": {
@@ -11143,6 +11167,10 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Applied AI Specialist-Cloud FullStack"
   },
+  "IBM:145749": {
+    "first_seen": "2026-12-16T20:42:37.587729Z",
+    "title": "Applied AI Specialist-Cloud FullStack"
+  },
   "IBM:145752": {
     "first_seen": "2026-11-28T00:22:09.357030Z",
     "title": "Applied AI Specialist-Cloud FullStack"
@@ -11739,6 +11767,10 @@
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
+  "IBM:146651": {
+    "first_seen": "2026-12-16T20:42:37.587729Z",
+    "title": "Application Developer-Salesforce"
+  },
   "IBM:146655": {
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Application Developer-SAP ABAP HANA"
@@ -12299,6 +12331,10 @@
     "first_seen": "2026-12-11T17:24:16.951728Z",
     "title": "Data Engineer-Data Platforms-Google"
   },
+  "IBM:149097": {
+    "first_seen": "2026-12-16T20:42:37.587729Z",
+    "title": "Data Engineer-Data Platforms-AWS"
+  },
   "IBM:149106": {
     "first_seen": "2026-12-15T03:05:25.211689Z",
     "title": "Software Developer"
@@ -12306,6 +12342,10 @@
   "IBM:149274": {
     "first_seen": "2026-12-15T03:05:25.211689Z",
     "title": "Application Developer-EAI"
+  },
+  "IBM:149565": {
+    "first_seen": "2026-12-16T20:42:37.587729Z",
+    "title": "Application Developer-SAP ABAP HANA"
   },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
@@ -15178,6 +15218,10 @@
   "Texas Instruments:25020869": {
     "first_seen": "2026-12-15T22:23:10.800726Z",
     "title": "Software Engineer"
+  },
+  "Thomson Reuters:JREQ199610": {
+    "first_seen": "2026-12-16T20:42:37.587729Z",
+    "title": "Automation and AI Developer"
   },
   "Thomson Reuters:JREQ199695": {
     "first_seen": "2026-11-06T16:40:33.766685Z",
