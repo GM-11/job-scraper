@@ -791,6 +791,10 @@
     "first_seen": "2026-12-16T20:42:37.587729Z",
     "title": "Software Development Engineer, Advertising Trust, Advertising Trust Tech"
   },
+  "Amazon:10632079": {
+    "first_seen": "2026-12-18T14:48:45.056174Z",
+    "title": "Software Development Engineer, ESI"
+  },
   "American Express:26010165": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
     "title": "Software Engineer I"
@@ -1791,6 +1795,10 @@
     "first_seen": "2026-10-07T17:17:54.399011Z",
     "title": ".NET Data Engineer"
   },
+  "EXL:19552": {
+    "first_seen": "2026-12-18T14:48:45.056174Z",
+    "title": "Frontend Developer"
+  },
   "EXL:19606": {
     "first_seen": "2026-09-02T17:18:50.709813Z",
     "title": "Google CX Developer"
@@ -2458,6 +2466,14 @@
   "EXL:23673": {
     "first_seen": "2026-12-13T02:10:34.670408Z",
     "title": "Google Platform Engineer"
+  },
+  "EXL:23850": {
+    "first_seen": "2026-12-18T14:48:45.056174Z",
+    "title": "Data Scientist"
+  },
+  "EXL:23852": {
+    "first_seen": "2026-12-18T14:48:45.056174Z",
+    "title": "Associate - Data Scientist"
   },
   "EXL:7078": {
     "first_seen": "2026-10-26T15:04:49.421777Z",
@@ -10909,7 +10925,7 @@
   },
   "IBM:144919": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
-    "title": "Software Developer - AuthMind"
+    "title": "Software Developer Backend - AuthMind"
   },
   "IBM:145202": {
     "first_seen": "2026-11-29T22:29:23.376289Z",
@@ -10927,13 +10943,17 @@
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Fullstack / UI Developer (React.Js)"
   },
+  "IBM:145327": {
+    "first_seen": "2026-12-18T14:48:45.056174Z",
+    "title": "Software Developer Backend - AuthMind"
+  },
   "IBM:145338": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
     "title": "Software Developer - AuthMind"
   },
   "IBM:145339": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
-    "title": "Software Developer - AuthMind"
+    "title": "Software Developer Backend - AuthMind"
   },
   "IBM:145341": {
     "first_seen": "2026-11-20T22:09:42.679519Z",
@@ -12375,12 +12395,20 @@
     "first_seen": "2026-12-15T03:05:25.211689Z",
     "title": "Application Developer-EAI"
   },
+  "IBM:149433": {
+    "first_seen": "2026-12-18T14:48:45.056174Z",
+    "title": "Software Engineer - Data & AI Products"
+  },
   "IBM:149537": {
     "first_seen": "2026-12-17T21:16:48.230838Z",
     "title": "Application Developer-Open Source"
   },
   "IBM:149565": {
     "first_seen": "2026-12-16T20:42:37.587729Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:149608": {
+    "first_seen": "2026-12-18T14:48:45.056174Z",
     "title": "Application Developer-SAP ABAP HANA"
   },
   "IBM:149614": {
@@ -13711,6 +13739,10 @@
     "first_seen": "2026-12-16T10:34:01.527998Z",
     "title": "System Software Engineer - GPU Profiling Engineer"
   },
+  "NVIDIA:893399406794": {
+    "first_seen": "2026-12-18T14:48:45.056174Z",
+    "title": "System Security Software Engineer"
+  },
   "NatWest:17365916": {
     "first_seen": "2026-08-28T21:16:17.648186Z",
     "title": "WoW - Software Engineer"
@@ -14478,6 +14510,10 @@
   "Oracle:353126": {
     "first_seen": "2026-12-09T17:50:41.802346Z",
     "title": "Java Full Stack developer-NetSuite"
+  },
+  "PayPal:274922360917": {
+    "first_seen": "2026-12-18T14:48:45.056174Z",
+    "title": "Data Scientist"
   },
   "PayPal:274922421738": {
     "first_seen": "2026-09-16T06:46:55.281161Z",
