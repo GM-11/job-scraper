@@ -847,6 +847,10 @@
     "first_seen": "2026-12-17T16:21:02.616527Z",
     "title": "AI Engineer I"
   },
+  "American Express:26018335": {
+    "first_seen": "2026-12-18T07:31:02.994772Z",
+    "title": "Data Engineer I"
+  },
   "Apple:200628323": {
     "first_seen": "2026-08-25T09:09:56.283563Z",
     "title": "devops-engineer"
@@ -12391,6 +12395,10 @@
     "first_seen": "2026-12-17T21:16:48.230838Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
   },
+  "IBM:149979": {
+    "first_seen": "2026-12-18T07:31:02.994772Z",
+    "title": "Associate System Engineer"
+  },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
     "title": "Application Developer-Cloud FullStack"
@@ -14578,6 +14586,10 @@
   "PayPal:274923957912": {
     "first_seen": "2026-12-17T21:16:48.230838Z",
     "title": "Software Engineer, Fullstack"
+  },
+  "PayPal:274923982879": {
+    "first_seen": "2026-12-18T07:31:02.994772Z",
+    "title": "Software Engineer"
   },
   "Paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
     "first_seen": "2026-11-19T14:16:18.358448Z",
