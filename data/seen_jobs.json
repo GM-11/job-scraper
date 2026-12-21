@@ -12439,6 +12439,10 @@
     "first_seen": "2026-12-18T07:31:02.994772Z",
     "title": "Associate System Engineer"
   },
+  "IBM:150474": {
+    "first_seen": "2026-12-21T10:03:54.644185Z",
+    "title": "Site Reliability Engineering Professional"
+  },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
     "title": "Application Developer-Cloud FullStack"
@@ -13483,6 +13487,18 @@
     "first_seen": "2026-11-30T16:44:40.045420Z",
     "title": "Data engineer - Warranty AI Solution"
   },
+  "Mercedes-Benz:252675": {
+    "first_seen": "2026-12-21T10:03:54.644185Z",
+    "title": "AI Engineer"
+  },
+  "Mercedes-Benz:252676": {
+    "first_seen": "2026-12-21T10:03:54.644185Z",
+    "title": "AI Engineer"
+  },
+  "Mercedes-Benz:252679": {
+    "first_seen": "2026-12-21T10:03:54.644185Z",
+    "title": "AI Engineer"
+  },
   "Microsoft:1970393556864918": {
     "first_seen": "2026-08-26T08:22:42.742129Z",
     "title": "Consultant - Dotnet Full Stack + AI"
@@ -13754,6 +13770,10 @@
   "NVIDIA:893399328913": {
     "first_seen": "2026-12-16T10:34:01.527998Z",
     "title": "System Software Engineer - GPU Profiling Engineer"
+  },
+  "NVIDIA:893399406643": {
+    "first_seen": "2026-12-21T10:03:54.644185Z",
+    "title": "System Software Engineer - Data Center Diagnostics"
   },
   "NVIDIA:893399406794": {
     "first_seen": "2026-12-18T14:48:45.056174Z",
