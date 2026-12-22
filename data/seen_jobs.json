@@ -803,9 +803,17 @@
     "first_seen": "2026-12-18T14:48:45.056174Z",
     "title": "Software Development Engineer, ESI"
   },
+  "Amazon:10632080": {
+    "first_seen": "2026-12-22T09:59:29.115268Z",
+    "title": "Software Development Engineer, ESI"
+  },
   "Amazon:10633418": {
     "first_seen": "2026-12-18T19:55:09.925145Z",
     "title": "Software Development Engineer, Alexa Endpoint Experiences"
+  },
+  "Amazon:10634198": {
+    "first_seen": "2026-12-22T09:59:29.115268Z",
+    "title": "Software Development Engineer"
   },
   "American Express:26010165": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
@@ -12451,9 +12459,17 @@
     "first_seen": "2026-12-17T21:16:48.230838Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
   },
+  "IBM:149978": {
+    "first_seen": "2026-12-22T09:59:29.115268Z",
+    "title": "Application Developer-SAP UX"
+  },
   "IBM:149979": {
     "first_seen": "2026-12-18T07:31:02.994772Z",
     "title": "Associate System Engineer"
+  },
+  "IBM:150246": {
+    "first_seen": "2026-12-22T09:59:29.115268Z",
+    "title": "Application Developer-Microsoft .NET Stack"
   },
   "IBM:150474": {
     "first_seen": "2026-12-21T10:03:54.644185Z",
@@ -13634,6 +13650,10 @@
   "Microsoft:1970393557079376": {
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "Software Engineer- II"
+  },
+  "Microsoft:1970393557131679": {
+    "first_seen": "2026-12-22T09:59:29.115268Z",
+    "title": "Consultant - Dotnet Fullstack & AI"
   },
   "Moody's:100062934016": {
     "first_seen": "2026-09-22T22:55:48.422309Z",
