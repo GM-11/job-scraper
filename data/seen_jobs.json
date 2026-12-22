@@ -1211,6 +1211,14 @@
     "first_seen": "2026-12-17T16:21:02.616527Z",
     "title": "Data Engineer, Aladdin Data, Associate"
   },
+  "BlackRock:104931556112": {
+    "first_seen": "2026-12-22T17:55:30.284680Z",
+    "title": "Platform Engineer (Software Engineer), Municipals, Analyst"
+  },
+  "BlackRock:104931556160": {
+    "first_seen": "2026-12-22T17:55:30.284680Z",
+    "title": "Algo Engineer (Software Engineer), Municipals (PMG), Analyst"
+  },
   "BlackRock:91936971120": {
     "first_seen": "2026-10-07T17:17:54.399011Z",
     "title": "Associate, Front-end Developer"
@@ -2494,6 +2502,10 @@
   "EXL:23852": {
     "first_seen": "2026-12-18T14:48:45.056174Z",
     "title": "Associate - Data Scientist"
+  },
+  "EXL:23862": {
+    "first_seen": "2026-12-22T17:55:30.284680Z",
+    "title": "Frontend Developer"
   },
   "EXL:7078": {
     "first_seen": "2026-10-26T15:04:49.421777Z",
@@ -12475,6 +12487,14 @@
     "first_seen": "2026-12-21T10:03:54.644185Z",
     "title": "Site Reliability Engineering Professional"
   },
+  "IBM:150669": {
+    "first_seen": "2026-12-22T17:55:30.284680Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
+  "IBM:150725": {
+    "first_seen": "2026-12-22T17:55:30.284680Z",
+    "title": "Data Engineer-Data Platforms-Google"
+  },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
     "title": "Application Developer-Cloud FullStack"
@@ -12702,6 +12722,10 @@
   "Jio:87711181": {
     "first_seen": "2026-11-18T14:58:37.907120Z",
     "title": "Software Engineer"
+  },
+  "Jio:87998646": {
+    "first_seen": "2026-12-22T17:55:30.284680Z",
+    "title": "Software Development Engineer I"
   },
   "Kyndryl:R-55456": {
     "first_seen": "2026-09-03T12:01:43.101858Z",
@@ -14699,6 +14723,14 @@
     "first_seen": "2026-12-18T07:31:02.994772Z",
     "title": "Software Engineer"
   },
+  "PayPal:274924114594": {
+    "first_seen": "2026-12-22T17:55:30.284680Z",
+    "title": "Software Engineer, Back End"
+  },
+  "PayPal:274924213809": {
+    "first_seen": "2026-12-22T17:55:30.284680Z",
+    "title": "Machine Learning, AI Intern"
+  },
   "Paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
     "first_seen": "2026-11-19T14:16:18.358448Z",
     "title": "Backend - Intern ( SEA & Europe)"
@@ -14882,6 +14914,10 @@
   "Rippling:acf82f7d-5595-47c4-8e08-45c9d9a93529__bangalore-india": {
     "first_seen": "2026-09-17T08:29:52.757465Z",
     "title": "Software Engineer I - FullStack"
+  },
+  "Rippling:d0ff0be8-1616-4005-9e84-b4690bcc7b68__bangalore-india": {
+    "first_seen": "2026-12-22T17:55:30.284680Z",
+    "title": "Software Engineer - Time & Attendance"
   },
   "S&P Global:324027": {
     "first_seen": "2026-08-18T22:47:01.768377Z",
