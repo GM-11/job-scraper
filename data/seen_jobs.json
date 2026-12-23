@@ -1091,6 +1091,10 @@
     "first_seen": "2026-10-21T14:33:00.788470Z",
     "title": "Specialist, Infrastructure Engineer"
   },
+  "BNY:84743": {
+    "first_seen": "2026-12-23T11:12:03.158011Z",
+    "title": "Associate, Full-Stack Engineer"
+  },
   "Bain & Company:100086": {
     "first_seen": "2026-08-25T20:10:11.152986Z",
     "title": "Associate \u2013 Gen AI Full stack Engineer"
@@ -12335,6 +12339,10 @@
     "first_seen": "2026-12-04T15:44:00.327733Z",
     "title": "Data Engineer-Data Platforms-Google"
   },
+  "IBM:147664": {
+    "first_seen": "2026-12-23T11:12:03.158011Z",
+    "title": "Data Engineer-Data Platforms-SnowFlake"
+  },
   "IBM:147666": {
     "first_seen": "2026-12-12T09:31:36.455125Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
@@ -12455,6 +12463,10 @@
     "first_seen": "2026-12-18T14:48:45.056174Z",
     "title": "Software Engineer - Data & AI Products"
   },
+  "IBM:149455": {
+    "first_seen": "2026-12-23T11:12:03.158011Z",
+    "title": "Application Developer-AWS Cloud FullStack"
+  },
   "IBM:149537": {
     "first_seen": "2026-12-17T21:16:48.230838Z",
     "title": "Application Developer-Open Source"
@@ -12483,6 +12495,10 @@
     "first_seen": "2026-12-17T21:16:48.230838Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
   },
+  "IBM:149686": {
+    "first_seen": "2026-12-23T11:12:03.158011Z",
+    "title": "Application Developer-AWS Cloud Fullstack"
+  },
   "IBM:149978": {
     "first_seen": "2026-12-22T09:59:29.115268Z",
     "title": "Application Developer-SAP UX"
@@ -12490,6 +12506,10 @@
   "IBM:149979": {
     "first_seen": "2026-12-18T07:31:02.994772Z",
     "title": "Associate System Engineer"
+  },
+  "IBM:150023": {
+    "first_seen": "2026-12-23T11:12:03.158011Z",
+    "title": "Application Developer-Salesforce"
   },
   "IBM:150246": {
     "first_seen": "2026-12-22T09:59:29.115268Z",
@@ -12506,6 +12526,10 @@
   "IBM:150725": {
     "first_seen": "2026-12-22T17:55:30.284680Z",
     "title": "Data Engineer-Data Platforms-Google"
+  },
+  "IBM:150864": {
+    "first_seen": "2026-12-23T11:12:03.158011Z",
+    "title": "Application Developer-Open Source"
   },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
