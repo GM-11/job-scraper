@@ -11643,6 +11643,10 @@
     "first_seen": "2026-12-15T03:05:25.211689Z",
     "title": "Application Developer-SAP UX"
   },
+  "IBM:146533": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Application Developer-SAP UX"
+  },
   "IBM:146543": {
     "first_seen": "2026-12-03T06:04:23.514454Z",
     "title": "Application Developer-SAP ABAP HANA"
@@ -12499,6 +12503,22 @@
     "first_seen": "2026-12-23T11:12:03.158011Z",
     "title": "Application Developer-AWS Cloud Fullstack"
   },
+  "IBM:149687": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Application Developer-AWS Cloud Fullstack"
+  },
+  "IBM:149689": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Application Developer-AWS Cloud Fullstack"
+  },
+  "IBM:149690": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Application Developer-AWS Cloud Fullstack"
+  },
+  "IBM:149694": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Application Developer-AWS Cloud Fullstack"
+  },
   "IBM:149978": {
     "first_seen": "2026-12-22T09:59:29.115268Z",
     "title": "Application Developer-SAP UX"
@@ -12510,6 +12530,30 @@
   "IBM:150023": {
     "first_seen": "2026-12-23T11:12:03.158011Z",
     "title": "Application Developer-Salesforce"
+  },
+  "IBM:150208": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Application Developer-Microsoft Cloud"
+  },
+  "IBM:150210": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Application Developer-Microsoft Cloud"
+  },
+  "IBM:150212": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Application Developer-Microsoft Dynamics 365 Customer Engagement"
+  },
+  "IBM:150213": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Application Developer-Microsoft Dynamics 365 Customer Engagement"
+  },
+  "IBM:150214": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:150216": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Application Developer-System i"
   },
   "IBM:150246": {
     "first_seen": "2026-12-22T09:59:29.115268Z",
@@ -12526,6 +12570,10 @@
   "IBM:150725": {
     "first_seen": "2026-12-22T17:55:30.284680Z",
     "title": "Data Engineer-Data Platforms-Google"
+  },
+  "IBM:150863": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Application Developer-Open Source"
   },
   "IBM:150864": {
     "first_seen": "2026-12-23T11:12:03.158011Z",
@@ -12761,6 +12809,42 @@
   },
   "Jio:87998646": {
     "first_seen": "2026-12-22T17:55:30.284680Z",
+    "title": "Software Development Engineer I"
+  },
+  "Jio:88007272": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Engineer SRE"
+  },
+  "Jio:88007363": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Engineer SRE"
+  },
+  "Jio:88007381": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Engineer SRE"
+  },
+  "Jio:88007385": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Engineer SRE"
+  },
+  "Jio:88007402": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Data Scientist"
+  },
+  "Jio:88011674": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Data Scientist"
+  },
+  "Jio:88011809": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Engineer SRE"
+  },
+  "Jio:88011813": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Engineer SRE"
+  },
+  "Jio:88011851": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
     "title": "Software Development Engineer I"
   },
   "Kyndryl:R-55456": {
@@ -13591,6 +13675,10 @@
     "first_seen": "2026-12-21T10:03:54.644185Z",
     "title": "AI Engineer"
   },
+  "Mercedes-Benz:253132": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "VAN HVAC System Engineer"
+  },
   "Microsoft:1970393556864918": {
     "first_seen": "2026-08-26T08:22:42.742129Z",
     "title": "Consultant - Dotnet Full Stack + AI"
@@ -13753,6 +13841,10 @@
   },
   "Moody's:104713303456": {
     "first_seen": "2026-12-17T16:21:02.616527Z",
+    "title": "Software Engineer"
+  },
+  "Moody's:104964951120": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
     "title": "Software Engineer"
   },
   "Moody's:96590315056": {
@@ -14770,6 +14862,10 @@
   "PayPal:274924213809": {
     "first_seen": "2026-12-22T17:55:30.284680Z",
     "title": "Machine Learning, AI Intern"
+  },
+  "PayPal:274924248126": {
+    "first_seen": "2026-12-23T18:44:51.285626Z",
+    "title": "Software Engineer"
   },
   "Paytm:0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8": {
     "first_seen": "2026-11-19T14:16:18.358448Z",
