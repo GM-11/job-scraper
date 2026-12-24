@@ -12451,6 +12451,10 @@
     "first_seen": "2026-12-11T17:24:16.951728Z",
     "title": "Data Engineer-Data Platforms-Google"
   },
+  "IBM:148925": {
+    "first_seen": "2026-12-24T12:30:05.750688Z",
+    "title": "Software Developer - Confluent"
+  },
   "IBM:149097": {
     "first_seen": "2026-12-16T20:42:37.587729Z",
     "title": "Data Engineer-Data Platforms-AWS"
@@ -12531,6 +12535,14 @@
     "first_seen": "2026-12-23T11:12:03.158011Z",
     "title": "Application Developer-Salesforce"
   },
+  "IBM:150038": {
+    "first_seen": "2026-12-24T12:30:05.750688Z",
+    "title": "Quality Engineer-FullStack"
+  },
+  "IBM:150040": {
+    "first_seen": "2026-12-24T12:30:05.750688Z",
+    "title": "Quality Engineer-FullStack"
+  },
   "IBM:150208": {
     "first_seen": "2026-12-23T18:44:51.285626Z",
     "title": "Application Developer-Microsoft Cloud"
@@ -12550,6 +12562,10 @@
   "IBM:150214": {
     "first_seen": "2026-12-23T18:44:51.285626Z",
     "title": "Application Developer-SAP ABAP HANA"
+  },
+  "IBM:150215": {
+    "first_seen": "2026-12-24T12:30:05.750688Z",
+    "title": "Application Developer-System i"
   },
   "IBM:150216": {
     "first_seen": "2026-12-23T18:44:51.285626Z",
@@ -12578,6 +12594,26 @@
   "IBM:150864": {
     "first_seen": "2026-12-23T11:12:03.158011Z",
     "title": "Application Developer-Open Source"
+  },
+  "IBM:150871": {
+    "first_seen": "2026-12-24T12:30:05.750688Z",
+    "title": "Data Engineer-Data Platforms-Google"
+  },
+  "IBM:150872": {
+    "first_seen": "2026-12-24T12:30:05.750688Z",
+    "title": "Data Engineer-Data Platforms-Google"
+  },
+  "IBM:150940": {
+    "first_seen": "2026-12-24T12:30:05.750688Z",
+    "title": "Application Developer-SAP UX"
+  },
+  "IBM:150943": {
+    "first_seen": "2026-12-24T12:30:05.750688Z",
+    "title": "Quality Engineer-FullStack"
+  },
+  "IBM:150993": {
+    "first_seen": "2026-12-24T12:30:05.750688Z",
+    "title": "Data Engineer-Data Platforms-Google"
   },
   "IBM:79363": {
     "first_seen": "2026-09-07T17:07:29.007061Z",
@@ -13790,6 +13826,10 @@
   "Microsoft:1970393557050455": {
     "first_seen": "2026-11-03T10:19:42.960094Z",
     "title": "Software Engineer - II"
+  },
+  "Microsoft:1970393557050960": {
+    "first_seen": "2026-12-24T12:30:05.750688Z",
+    "title": "Software Engineer"
   },
   "Microsoft:1970393557070761": {
     "first_seen": "2026-11-16T12:14:31.889730Z",
