@@ -843,6 +843,10 @@
     "first_seen": "2026-12-28T23:35:44.345635Z",
     "title": "Software Development Engineer - II"
   },
+  "Amazon:10638403": {
+    "first_seen": "2026-12-29T14:32:34.553722Z",
+    "title": "Data Engineer I, Data Engineer RBS"
+  },
   "American Express:26010165": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
     "title": "Software Engineer I"
@@ -982,6 +986,10 @@
   "Apple:200701643": {
     "first_seen": "2026-12-22T22:57:58.703020Z",
     "title": "database-engineer-search-sre"
+  },
+  "Arcesium:4853118007": {
+    "first_seen": "2026-12-29T14:32:34.553722Z",
+    "title": "Software Engineer - Test Engineering"
   },
   "Arcesium:5207754007": {
     "first_seen": "2026-09-09T15:17:52.901816Z",
@@ -2838,6 +2846,10 @@
   "Ericsson:563121777776014": {
     "first_seen": "2026-12-11T01:15:43.864299Z",
     "title": "Telecom Solution Tool Developer"
+  },
+  "Ericsson:563121777906055": {
+    "first_seen": "2026-12-29T14:32:34.553722Z",
+    "title": "Cloud Engineer"
   },
   "GlobalLogic:0061f22df64eb658": {
     "first_seen": "2026-08-18T22:47:01.768377Z",
@@ -12639,6 +12651,10 @@
     "first_seen": "2026-12-24T12:30:05.750688Z",
     "title": "Application Developer-SAP UX"
   },
+  "IBM:150941": {
+    "first_seen": "2026-12-29T14:32:34.553722Z",
+    "title": "Quality Engineer-FullStack"
+  },
   "IBM:150943": {
     "first_seen": "2026-12-24T12:30:05.750688Z",
     "title": "Quality Engineer-FullStack"
@@ -12647,12 +12663,28 @@
     "first_seen": "2026-12-24T12:30:05.750688Z",
     "title": "Data Engineer-Data Platforms-Google"
   },
+  "IBM:151049": {
+    "first_seen": "2026-12-29T14:32:34.553722Z",
+    "title": "Infrastructure Specialist-AWS DevOps"
+  },
   "IBM:151132": {
     "first_seen": "2026-12-28T12:34:55.408906Z",
     "title": "Associate System Engineer"
   },
+  "IBM:151239": {
+    "first_seen": "2026-12-29T14:32:34.553722Z",
+    "title": "Back-End Developer"
+  },
+  "IBM:151270": {
+    "first_seen": "2026-12-29T14:32:34.553722Z",
+    "title": "Data Engineer-Data Platforms-SnowFlake"
+  },
   "IBM:151271": {
     "first_seen": "2026-12-28T23:35:44.345635Z",
+    "title": "Data Engineer-Data Platforms-SnowFlake"
+  },
+  "IBM:151274": {
+    "first_seen": "2026-12-29T14:32:34.553722Z",
     "title": "Data Engineer-Data Platforms-SnowFlake"
   },
   "IBM:79363": {
@@ -15770,6 +15802,10 @@
   "Thomson Reuters:JREQ204994": {
     "first_seen": "2026-11-13T10:25:36.302315Z",
     "title": "Software Engineer"
+  },
+  "Thomson Reuters:JREQ207012": {
+    "first_seen": "2026-12-29T14:32:34.553722Z",
+    "title": "Software Engineer, BI Platform"
   },
   "Tower Research Capital:6629676": {
     "first_seen": "2026-10-30T16:41:06.786474Z",
